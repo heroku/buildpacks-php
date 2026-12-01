@@ -17,5 +17,5 @@ url = { version = "2", features = ["serde"] }
 
 [dev-dependencies]
 assert-json-diff = "2"
-rstest = "0.28"
+rstest = "0.29"
 serde_test = "1"
