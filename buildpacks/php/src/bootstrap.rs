@@ -8,9 +8,9 @@ use libcnb::layer_env::Scope;
 use std::path::PathBuf;
 
 #[rustfmt::skip]
-pub(crate) const PLATFORM_REPOSITORY_SNAPSHOT: &str = "40be8a46d0f74c565552b43168f799b21dc74b6535c25c71ac10196dee499431";
-const PHP_VERSION: &str = "8.4.28";
-const COMPOSER_VERSION: &str = "2.9.8";
+pub(crate) const PLATFORM_REPOSITORY_SNAPSHOT: &str = "e1639ad019a03591f8bdf7e2a4ea0659f0c1bf05ee404a325301871afc5a8a9c";
+const PHP_VERSION: &str = "8.4.29";
+const COMPOSER_VERSION: &str = "2.11.4";
 
 // TODO: Switch to libcnb's struct layer API.
 #[allow(deprecated)]
