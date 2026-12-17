@@ -7,8 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added PHP 8.2.37. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added PHP 8.3.38. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added PHP 8.4.29. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added PHP 8.5.14. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-amqp` 2.3.0. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-blackfire` 2026.12.2. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-event` 4.0.2. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-grpc` 1.86.1. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-mongodb` 2.6.0. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-newrelic` 12.15.0.45. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Added `ext-phalcon` 5.24.1. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+
 ### Changed
 
+- Updated `apache` to 2.4.72. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Updated `blackfire` to 2026.12.1. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Updated `composer` 2.2 to 2.2.34. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Updated `composer` 2.11 to 2.11.4. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Updated `nginx` to 1.30.9. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
+- Use Composer 2.11 for bootstrapping. ([#383](https://github.com/heroku/buildpacks-php/pull/383))
 - Updated `libcnb` and `libherokubuildpack` to 0.32.2. ([#377](https://github.com/heroku/buildpacks-php/pull/377))
 
 ## [1.8.1] - 2026-11-19
