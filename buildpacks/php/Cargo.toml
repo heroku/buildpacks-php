@@ -34,7 +34,7 @@ warned = "0.1"
 
 [dev-dependencies]
 assert-json-diff = "2"
-figment = { version = "0.10", features = ["toml"] }
+figment = { version = "0.11", features = ["toml"] }
 libcnb-test = "=0.32.2"
 rstest = "0.29"
 tempfile = "3"
